@@ -1,0 +1,22 @@
+/* style for header */
+header {
+    background-color: var(--clr-white);
+}
+
+nav {
+    padding: 16px 0;
+}
+
+.logo img {
+    max-width: 139px;
+}
+
+.navitems {
+    gap: 32px;
+}
+.navitems a{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 150%;
+    color: var(--clr-secondary);
+}
