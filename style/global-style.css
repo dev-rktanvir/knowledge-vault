@@ -1,0 +1,25 @@
+/* Google fonts  */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.inter-font {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+}
+
+/* Colors */
+:root{
+    --clr-white: #ffffff;
+    --clr-primary: #30B868;
+    --clr-secondary: #001931;
+    --clr-text: #627382;
+    --clr-cream-bg: #F7F6F2;
+    --clr-orange-bg: #F95555;
+}
+
+/* Global style */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
