@@ -52,9 +52,15 @@ a{
 .flex {
     display: flex;
 }
+.flex-col{
+    flex-direction: column;
+}
 
 .justify-between {
     justify-content: space-between;
+}
+.justify-center{
+    justify-content: center;
 }
 
 .align-center {

@@ -20,3 +20,51 @@ nav {
     line-height: 150%;
     color: var(--clr-secondary);
 }
+
+/* style for hero section */
+
+.hero{
+    background-image: url("../assets/hero-bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top center;
+    padding-top: 115px;
+    padding-bottom: 180px;
+    text-align: center;
+}
+.hero > div{
+    gap: 16px;
+}
+
+.hero-btn{
+    background-color: var(--clr-white);
+    padding: 8px 12px;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--clr-primary);
+    border-radius: 1000px;
+    cursor: pointer;
+    width: fit-content;
+    gap: 4px;
+}
+
+.hero h1{
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 84px;
+    color: var(--clr-white);
+    text-transform: capitalize;
+}
+.highlight{
+    color: var(--clr-primary);
+}
+.hero p{
+    font-size: 18px;
+    line-height: 24px;
+    color: var(--clr-white);
+    max-width: 770px;
+}
+.hero-buttons{
+    gap: 16px;
+    margin-top: 16px;
+}
