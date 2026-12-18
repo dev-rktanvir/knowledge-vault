@@ -36,13 +36,16 @@ ul{
 a{
     text-decoration: none;
 }
+h2{
+    text-transform: capitalize;
+}
 
 .btn{
     background-color: var(--clr-primary);
     border: none;
     border-radius: 4px;
     padding: 12px 16px;
-    font-size: 16;
+    font-size: 16px;
     font-weight: 600;
     color: var(--clr-white);
     cursor: pointer;
