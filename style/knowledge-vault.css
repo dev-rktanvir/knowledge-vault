@@ -135,3 +135,20 @@ nav {
     color: var(--clr-secondary);
     gap: 16px;
 }
+
+/* style for think more section */
+
+.think-more{
+    margin-bottom: 120px;
+}
+.think-more > div{
+    background-color: var(--clr-cream-bg);
+    padding: 80px 40px;
+    border-radius: 12px;
+}
+.think-more .text{
+    margin-top: 16px;
+}
+.think-more button{
+    margin-top: 24px;
+}

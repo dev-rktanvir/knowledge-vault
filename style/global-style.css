@@ -60,6 +60,9 @@ a{
     line-height: 20px;
     color: var(--clr-text);
 }
+.text-center{
+    text-align: center;
+}
 
 /* Flex propertis */
 
