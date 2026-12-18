@@ -106,3 +106,32 @@ nav {
     margin: 16px 0;
     min-height: 48px;
 }
+
+/* style for brain section */
+.brain > div{
+    gap: 60px;
+}
+.brain-banner img{
+    max-width: 600px;
+}
+.brain span{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    text-transform: uppercase;
+    color: var(--clr-primary);
+}
+.brain h2{
+    margin: 16px 0;
+}
+.brain p{
+    max-width: 465px;
+}
+.brain ul{
+    margin-top: 40px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    color: var(--clr-secondary);
+    gap: 16px;
+}
