@@ -63,7 +63,7 @@ h2 {
 }
 
 .section-title {
-    font-size: 48px;
+    font-size: 3rem;
     font-weight: 700;
     color: var(--clr-secondary);
 }

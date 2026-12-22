@@ -1,30 +1,66 @@
 /* Responsive Design for Mobile devices */
 @media screen and (max-width:576px) {
-   /* style for nav */
-    .navitems, .nav-btn{
+
+    /* Global style */
+
+    .section-title {
+        font-size: 2.6rem;
+    }
+
+    .section-top-padding {
+        padding-top: 60px;
+    }
+
+    /* style for nav */
+    .navitems,
+    .nav-btn {
         display: none;
     }
-    .mobile-menu{
+
+    .mobile-menu {
         display: block;
     }
 
     /* hero section */
-    .hero{
+    .hero {
         padding-bottom: 100px;
     }
-    .hero h1{
+
+    .hero h1 {
         font-size: 2.3rem;
     }
-    .hero-buttons{
+
+    .hero-buttons {
         justify-content: center;
+    }
+
+    /* style for note section */
+    .note-cards {
+        grid-template-columns: repeat(1, 1fr);
     }
 }
 
 /* Responsive Design for Tablet devices */
 
 @media screen and (min-width: 576px) and (max-width: 992px) {
+
+    /* Global style */
+
+    .section-title {
+        font-size: 2.8rem;
+    }
+
+    .section-top-padding {
+        padding-top: 80px;
+    }
+
     /* hero section */
-    .hero h1{
+    .hero h1 {
         font-size: 3.6rem;
+    }
+
+    /* style for note section */
+    .note-cards {
+        grid-template-columns: repeat(2, 1fr);
     }
 }

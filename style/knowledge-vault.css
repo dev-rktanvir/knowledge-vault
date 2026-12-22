@@ -103,7 +103,7 @@ nav {
     height: 60px;
 }
 .note-card h3{
-    font-size: 24px;
+    font-size: 1.5rem;
     font-weight: 600;
     color: var(--clr-secondary);
     margin: 16px 0;
