@@ -45,10 +45,24 @@
         justify-content: center;
         text-align: center;
     }
-    
-    .brain span{
+
+    .brain span {
         display: block;
         text-align: center;
+    }
+
+    /* style for think more section */
+
+    .think-more>div {
+        padding: 60px 20px;
+    }
+
+    .think-more h2 {
+        font-size: 2.4rem;
+    }
+
+    .think-more {
+        margin-bottom: 60px;
     }
 }
 
@@ -76,10 +90,16 @@
         grid-template-columns: repeat(2, 1fr);
     }
 
-       /* style for brain section */
+    /* style for brain section */
     .brain>div {
         flex-direction: column;
         justify-content: center;
-        
+
+    }
+
+    /* style for think more section */
+
+    .think-more {
+        margin-bottom: 80px;
     }
 }

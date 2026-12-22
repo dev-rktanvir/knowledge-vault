@@ -119,9 +119,9 @@ nav {
     max-width: 600px;
 }
 .brain span{
-    font-size: 16px;
+    font-size: 1rem;
     font-weight: 500;
-    line-height: 20px;
+    line-height: 1.25;
     text-transform: uppercase;
     color: var(--clr-primary);
 }
@@ -133,9 +133,9 @@ nav {
 }
 .brain ul{
     margin-top: 40px;
-    font-size: 16px;
+    font-size: 1rem;
     font-weight: 500;
-    line-height: 20px;
+    line-height: 1.25;
     color: var(--clr-secondary);
     gap: 16px;
 }
