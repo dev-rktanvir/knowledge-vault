@@ -161,9 +161,6 @@ nav {
 
 footer{
     background-color: var(--clr-secondary);
-}
-footer > div{
-    padding-top: 120px;
     padding-bottom: 30px;
 }
 footer h3{
