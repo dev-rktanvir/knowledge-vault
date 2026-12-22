@@ -1,0 +1,10 @@
+/* Responsive Design for Mobile devices */
+@media screen and (max-width:576px) {
+   /* style for nav */
+    .navitems, .nav-btn{
+        display: none;
+    }
+    .mobile-menu{
+        display: block;
+    }
+}

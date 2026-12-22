@@ -20,6 +20,9 @@ nav {
     line-height: 150%;
     color: var(--clr-secondary);
 }
+.mobile-menu i{
+    font-size: 40px;
+}
 
 /* style for hero section */
 

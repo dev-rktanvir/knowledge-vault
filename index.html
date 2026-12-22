@@ -17,13 +17,14 @@
     <!-- Css Files -->
     <link rel="stylesheet" href="./style/global-style.css">
     <link rel="stylesheet" href="./style/knowledge-vault.css">
+    <link rel="stylesheet" href="./style/responsive.css">
 </head>
 
 <body class="inter-font">
     <!-- Website Header -->
-    <header>
+    <header class="container">
         <!-- Navbar -->
-        <nav class="container flex justify-between align-center">
+        <nav class="flex justify-between align-center">
             <!-- Logo -->
             <div class="logo">
                 <img src="./assets/logo-navbar.png" alt="">
@@ -37,8 +38,13 @@
             </ul>
 
             <!-- Button -->
-            <div>
+            <div class="nav-btn">
                 <button class="btn">Get Early Access</button>
+            </div>
+
+            <!-- Mobile menu icon -->
+            <div class="mobile-menu hide">
+                <i class="fa-solid fa-bars-staggered"></i>
             </div>
         </nav>
     </header>
@@ -46,7 +52,7 @@
     <!-- Website Main Content -->
     <main>
         <!-- Hero section -->
-        <section class="hero">
+        <section class="hero hide">
             <!-- Hero container -->
             <div class="container flex flex-col align-center">
                 <span class="hero-btn flex align-center">
@@ -69,7 +75,7 @@
         </section>
 
         <!-- Notes section -->
-        <section class="note section-top-padding">
+        <section class="note section-top-padding hide">
             <!-- Notes container -->
             <div class="container">
                 <!-- Title & sub-title -->
@@ -119,7 +125,7 @@
         </section>
 
         <!-- Brain section -->
-        <section class="brain section-top-padding">
+        <section class="brain section-top-padding hide">
             <!-- Brain container -->
             <div class="container flex align-center">
                 <!-- Brain Banner -->
@@ -159,7 +165,7 @@
         </section>
 
         <!-- Think More section -->
-        <section class="think-more section-top-padding">
+        <section class="think-more section-top-padding hide">
             <!-- Think more container -->
             <div class="container flex justify-center align-center">
                 <!-- content -->
@@ -179,7 +185,7 @@
     </main>
 
     <!-- Website Footer -->
-    <footer>
+    <footer class="hide">
         <!-- footer container -->
         <div class="container">
             <!-- Top part -->
