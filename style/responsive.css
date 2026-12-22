@@ -38,6 +38,18 @@
     .note-cards {
         grid-template-columns: repeat(1, 1fr);
     }
+
+    /* style for brain section */
+    .brain>div {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .brain span{
+        display: block;
+        text-align: center;
+    }
 }
 
 /* Responsive Design for Tablet devices */
@@ -62,5 +74,12 @@
     /* style for note section */
     .note-cards {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+       /* style for brain section */
+    .brain>div {
+        flex-direction: column;
+        justify-content: center;
+        
     }
 }

@@ -115,6 +115,7 @@ nav {
     gap: 60px;
 }
 .brain-banner img{
+    width: 100%;
     max-width: 600px;
 }
 .brain span{
